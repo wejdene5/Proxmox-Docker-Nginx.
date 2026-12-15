@@ -51,4 +51,6 @@ Proxmox VE – VirtualBox – Debian 12 – Docker – Nginx – HTML – Résea
 
 ## 8. Rapport du projet
 
-Le rapport PDF détaillant les étapes de réalisation et l'environnement technique est disponible dans ce dépôt.
+Le rapport complet du projet est disponible au format PDF :
+
+📄 [Consulter le rapport – Projet Cloud](projet%20cloud.pdf)
